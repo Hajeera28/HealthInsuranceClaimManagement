@@ -1,0 +1,52 @@
+<div class="dashboard-container">
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-left">
+                <h1 class="nav-title">Customer Management</h1>
+            </div>
+            <div class="nav-right">
+                <button class="back-btn" (click)="goBack()">← Back to Dashboard</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-content">
+        <div *ngIf="loading" class="loading">Loading customers...</div>
+        <div *ngIf="error" class="error-message">{{ error }}</div>
+
+        <div *ngIf="!loading && customers.length > 0" class="table-container">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Phone</th>
+                        <th>Address</th>
+                        <th>Date of Birth</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let c of customers">
+                        <td>{{ c.customerId }}</td>
+                        <td>{{ c.fullName }}</td>
+                        <td>{{ c.email }}</td>
+                        <td>{{ c.phoneNumber }}</td>
+                        <td>{{ c.address }}</td>
+                        <td>{{ c.dateOfBirth | date:'shortDate' }}</td>
+                        <td>
+                            <button class="delete-btn" (click)="deleteCustomer(c.customerId)">
+                                Delete
+                            </button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div *ngIf="!loading && customers.length === 0" class="no-data">
+            No customers found.
+        </div>
+    </div>
+</div>

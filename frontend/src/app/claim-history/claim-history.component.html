@@ -1,0 +1,92 @@
+<div class="dashboard-container">
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-left">
+                <div class="customer-info">
+                    <div class="customer-avatar">
+                        <div class="default-avatar">{{ customer?.fullName?.charAt(0) || 'C' }}</div>
+                    </div>
+                    <span class="customer-name">Claim History</span>
+                </div>
+            </div>
+            <div class="nav-right">
+                <button class="nav-btn" (click)="navigateToDashboard()">Dashboard</button>
+                <button class="nav-btn" (click)="purchasePolicy()">Purchase Policy</button>
+                <button class="nav-btn" (click)="navigateToProfile()">Profile</button>
+                <button class="logout-btn" (click)="logout()">Logout</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div *ngIf="error" class="error-message">{{ error }}</div>
+
+        <!-- Claims Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-number">{{ claims?.length || 0 }}</div>
+                <div class="stat-label">Total Claims</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{ getApprovedClaims() }}</div>
+                <div class="stat-label">Approved Claims</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{ getPendingClaims() }}</div>
+                <div class="stat-label">Pending Claims</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">{{ getTotalClaimAmount() | currency:'USD':'symbol':'1.0-0' }}</div>
+                <div class="stat-label">Total Amount</div>
+            </div>
+        </div>
+
+        <!-- Claims History Table -->
+        <div class="data-table">
+            <div class="table-header">
+                <h3>All Claims ({{ claims.length }})</h3>
+            </div>
+            <div class="table-container">
+                <div *ngIf="loading" class="loading-state">
+                    <div class="spinner"></div>
+                    <p>Loading claims...</p>
+                </div>
+
+                <div *ngIf="!loading && claims.length === 0" class="empty-state">
+                    <i class="fas fa-file-medical"></i>
+                    <h4>No Claims Found</h4>
+                    <p>You haven't submitted any claims yet.</p>
+                </div>
+
+                <table *ngIf="!loading && claims.length > 0">
+                    <thead>
+                        <tr>
+                            <th>Claim ID</th>
+                            <th>Claim Date</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                            <th>Policy Type</th>
+                            <th>Settlement Date</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let claim of claims">
+                            <td class="claim-id">#{{ claim.claimId }}</td>
+                            <td>{{ claim.claimDate | date:'MMM dd, yyyy' }}</td>
+                            <td class="amount">{{ claim.claimAmount | currency }}</td>
+                            <td>
+                                <span class="status-badge" [ngClass]="getStatusClass(claim.status)">
+                                    {{ claim.status }}
+                                </span>
+                            </td>
+                            <td>{{ claim.customerPolicy?.policy?.policyType || 'N/A' }}</td>
+                            <td>{{ claim.settlementDate ? (claim.settlementDate | date:'MMM dd, yyyy') : '-' }}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>

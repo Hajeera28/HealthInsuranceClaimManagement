@@ -1,0 +1,221 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<div class="container mt-4">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="text-dark">Customer Profile</h2>
+    <div>
+      <button *ngIf="!isEditing && customer" class="btn btn-outline-primary me-2" (click)="enableEdit()">
+        <i class="fas fa-edit"></i> Edit Profile
+      </button>
+      <button class="btn btn-outline-secondary" (click)="goBack()">
+        <i class="fas fa-arrow-left"></i> Back to Dashboard
+      </button>
+    </div>
+  </div>
+
+  <div *ngIf="loading" class="alert alert-info">
+    <i class="fas fa-spinner fa-spin"></i> Loading profile...
+  </div>
+  <div *ngIf="error" class="alert alert-danger">
+    <i class="fas fa-exclamation-triangle"></i> {{ error }}
+  </div>
+
+  <div *ngIf="customer && !loading" class="card shadow-lg border-0">
+    <div class="card-header bg-gradient" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+      <div class="d-flex align-items-center">
+        <div class="rounded-circle bg-white text-primary d-flex align-items-center justify-content-center me-3" style="width: 50px; height: 50px;">
+          <i class="fas fa-user fa-lg"></i>
+        </div>
+        <div>
+          <h4 class="mb-0">{{ customer.fullName || 'Customer Profile' }}</h4>
+          <small class="opacity-75">ID: {{ customer.customerId }}</small>
+        </div>
+      </div>
+    </div>
+    <div class="card-body p-4">
+      <!-- View Mode -->
+      <div *ngIf="!isEditing">
+        <div class="row g-4">
+          <div class="col-md-4 text-center">
+            <div class="profile-image-container mb-3">
+              <img *ngIf="getImageUrl()" [src]="getImageUrl()" alt="Profile" class="profile-image">
+              <div *ngIf="!getImageUrl()" class="profile-placeholder">
+                <i class="fas fa-user fa-3x"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">CUSTOMER ID</label>
+                  <p class="mb-0 fs-5">{{ customer.customerId }}</p>
+                </div>
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">FULL NAME</label>
+                  <p class="mb-0 fs-5">{{ customer.fullName || 'Not provided' }}</p>
+                </div>
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">EMAIL</label>
+                  <p class="mb-0 fs-5">{{ customer.email || 'Not provided' }}</p>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">PHONE NUMBER</label>
+                  <p class="mb-0 fs-5">{{ customer.phoneNumber || 'Not provided' }}</p>
+                </div>
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">ADDRESS</label>
+                  <p class="mb-0 fs-5">{{ customer.address || 'Not provided' }}</p>
+                </div>
+                <div class="info-item mb-3">
+                  <label class="text-muted small fw-bold">DATE OF BIRTH</label>
+                  <p class="mb-0 fs-5">{{ customer.dateOfBirth | date:'mediumDate' }}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Edit Mode -->
+      <form *ngIf="isEditing" [formGroup]="customerForm" (ngSubmit)="saveProfile()">
+        <div class="row g-4">
+          <div class="col-md-4">
+            <!-- Profile Image Upload -->
+            <div class="text-center mb-4">
+              <div class="profile-image-container mb-3">
+                <img *ngIf="imagePreview || getImageUrl()" [src]="imagePreview || getImageUrl()" alt="Profile" class="profile-image">
+                <div *ngIf="!imagePreview && !getImageUrl()" class="profile-placeholder">
+                  <i class="fas fa-user fa-3x"></i>
+                </div>
+              </div>
+              <div class="mb-3">
+                <label class="form-label fw-bold">Profile Image</label>
+                <input type="file" class="form-control" (change)="onFileSelected($event)" accept="image/*">
+                <small class="text-muted">Upload a profile picture (JPG, PNG)</small>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-8">
+            <div class="row">
+              <div class="col-md-6">
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Customer ID</label>
+                  <input type="text" class="form-control bg-light" [value]="customer.customerId" readonly>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Full Name *</label>
+                  <input type="text" class="form-control" formControlName="fullName" required>
+                  <div *ngIf="customerForm.get('fullName')?.invalid && customerForm.get('fullName')?.touched" class="text-danger small">
+                    Full name is required
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Email *</label>
+                  <input type="email" class="form-control" formControlName="email" required>
+                  <div *ngIf="customerForm.get('email')?.invalid && customerForm.get('email')?.touched" class="text-danger small">
+                    Valid email is required
+                  </div>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Phone Number *</label>
+                  <input type="text" class="form-control" formControlName="phoneNumber" required>
+                  <div *ngIf="customerForm.get('phoneNumber')?.invalid && customerForm.get('phoneNumber')?.touched" class="text-danger small">
+                    Phone number is required
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Address *</label>
+                  <textarea class="form-control" formControlName="address" rows="3" required></textarea>
+                  <div *ngIf="customerForm.get('address')?.invalid && customerForm.get('address')?.touched" class="text-danger small">
+                    Address is required
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <label class="form-label fw-bold">Date of Birth *</label>
+                  <input type="date" class="form-control" formControlName="dateOfBirth" required>
+                  <div *ngIf="customerForm.get('dateOfBirth')?.invalid && customerForm.get('dateOfBirth')?.touched" class="text-danger small">
+                    Date of birth is required
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <hr class="my-4">
+        <div class="d-flex gap-2">
+          <button type="submit" class="btn btn-success px-4" [disabled]="customerForm.invalid || saving">
+            <i class="fas fa-save"></i> {{ saving ? 'Saving...' : 'Save Changes' }}
+          </button>
+          <button type="button" class="btn btn-outline-secondary px-4" (click)="cancelEdit()">
+            <i class="fas fa-times"></i> Cancel
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div *ngIf="!customer && !loading && !error" class="alert alert-info">
+    <i class="fas fa-info-circle"></i> No customer profile found.
+  </div>
+</div>
+
+<style>
+.info-item {
+  border-left: 3px solid #667eea;
+  padding-left: 15px;
+}
+
+.card {
+  border-radius: 15px;
+}
+
+.card-header {
+  border-radius: 15px 15px 0 0 !important;
+}
+
+.btn {
+  border-radius: 8px;
+}
+
+.form-control {
+  border-radius: 8px;
+  border: 2px solid #e9ecef;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.profile-image-container {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #667eea;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-placeholder {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  border: 4px solid #ddd;
+}
+</style>

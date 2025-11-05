@@ -1,0 +1,101 @@
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<div class="container mt-4">
+  <h2>Add New Policy</h2>
+  <form (ngSubmit)="savePolicy()" #policyForm="ngForm">
+    <div class="mb-3">
+      <label class="form-label">Policy Number</label>
+      <input
+        type="text"
+        class="form-control"
+        [(ngModel)]="policy.policyNumber"
+        name="policyNumber"
+        required
+      />
+    </div>
+
+ <div class="mb-3">
+  <label class="form-label">Policy Type</label>
+  <select class="form-control" [(ngModel)]="policy.policyType" name="policyType" required>
+    <option value="" disabled selected>Select Policy Type</option>
+    <option value="Mediclaim Insurance">Mediclaim Insurance</option>
+    <option value="Individual Health Insurance">Individual Health Insurance</option>
+    <option value="Family Floater Insurance">Family Floater Insurance</option>
+    <option value="Senior Citizens Health Insurance">Senior Citizens Health Insurance</option>
+    <option value="Unit Linked Health Plans">Unit Linked Health Plans</option>
+    <option value="Critical Illness Plans">Critical Illness Plans</option>
+    <option value="Personal Accident Plans">Personal Accident Plans</option>
+    <option value="Hospital Daily Cash Plan">Hospital Daily Cash Plan</option>
+    <option value="Disease Specific Insurance Plans">Disease Specific Insurance Plans</option>
+    <option value="Group Health Insurance">Group Health Insurance</option>
+    <option value="Top Up Health Insurance">Top Up Health Insurance</option>
+    <option value="Indemnity Plans">Indemnity Plans</option>
+    <option value="Defined Benefit Plans">Defined Benefit Plans</option>
+  </select>
+</div>
+
+
+    <div class="mb-3">
+      <label class="form-label">Premium Amount (₹)</label>
+      <input
+        type="number"
+        class="form-control"
+        [(ngModel)]="policy.premiumAmount"
+        name="premiumAmount"
+        required
+      />
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Coverage Amount (₹)</label>
+      <input
+        type="number"
+        class="form-control"
+        [(ngModel)]="policy.coverageAmount"
+        name="coverageAmount"
+        required
+      />
+    </div>
+
+    <!-- <div class="mb-3">
+      <label class="form-label">Start Date</label>
+      <input
+        type="date"
+        class="form-control"
+        [(ngModel)]="policy.startDate"
+        name="startDate"
+        required
+      />
+    </div> -->
+
+    <!-- <div class="mb-3">
+      <label class="form-label">End Date</label>
+      <input
+        type="date"
+        class="form-control"
+        [(ngModel)]="policy.endDate"
+        name="endDate"
+        required
+      />
+    </div> -->
+
+    <!-- <div class="mb-3">
+      <label class="form-label">Customer ID</label>
+      <input
+        type="number"
+        class="form-control"
+        [(ngModel)]="policy.customerId"
+        name="customerId"
+        required
+      />
+    </div> -->
+
+    <button type="submit" class="btn btn-primary">Save Policy</button>
+    <button
+      type="button"
+      class="btn btn-secondary ms-2"
+      routerLink="/policy"
+    >
+      Cancel
+    </button>
+  </form>
+</div>

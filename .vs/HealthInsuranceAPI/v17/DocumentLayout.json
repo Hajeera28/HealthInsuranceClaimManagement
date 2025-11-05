@@ -1,0 +1,558 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\migrations\\20250926113735_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\migrations\\20250926113735_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\data\\insurancecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\data\\insurancecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\claimofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\claimofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\interface\\iclaimofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\interface\\iclaimofficer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\repositories\\claimofficerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\repositories\\claimofficerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\hospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\controllers\\tokencontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\claimdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\hospitaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\hospitaldto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\customerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\controllers\\claimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\claimofficerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\claimofficerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\repositories\\claimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\repositories\\claimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\controllers\\hospitalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\controllers\\hospitalcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\healthinsuranceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\healthinsuranceapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\models\\claimhospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\models\\claimhospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\interface\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\interface\\icustomer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\interface\\iclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\interface\\iclaim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\repositories\\hospitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\repositories\\hospitalrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\interface\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\interface\\ihospital.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\controllers\\policycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\signupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|c:\\users\\user\\source\\repos\\healthinsuranceapi\\healthinsuranceapi\\dto\\policydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05E85799-E950-4DCC-9C83-E38E030E8D2E}|HealthInsuranceAPI\\HealthInsuranceAPI.csproj|solutionrelative:healthinsuranceapi\\dto\\policydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20250926113735_initial.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Migrations\\20250926113735_initial.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Migrations\\20250926113735_initial.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Migrations\\20250926113735_initial.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Migrations\\20250926113735_initial.cs",
+              "ViewState": "AgIAAJoAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T11:53:17.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IClaimOfficer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IClaimOfficer.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Interface\\IClaimOfficer.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IClaimOfficer.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Interface\\IClaimOfficer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:46:53.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ClaimOfficerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\ClaimOfficerRepository.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Repositories\\ClaimOfficerRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\ClaimOfficerRepository.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Repositories\\ClaimOfficerRepository.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwCUAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T09:43:34.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ClaimOfficerDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\ClaimOfficerDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\ClaimOfficerDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\ClaimOfficerDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\ClaimOfficerDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:29:49.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "HealthInsuranceAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\HealthInsuranceAPI.csproj",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\HealthInsuranceAPI.csproj",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\HealthInsuranceAPI.csproj",
+              "RelativeToolTip": "HealthInsuranceAPI\\HealthInsuranceAPI.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-26T06:19:41.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClaimOfficer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\ClaimOfficer.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\ClaimOfficer.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\ClaimOfficer.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\ClaimOfficer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvxgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:11:38.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClaimHospital.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\ClaimHospital.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\ClaimHospital.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\ClaimHospital.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\ClaimHospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:11:24.684Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ICustomer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\ICustomer.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Interface\\ICustomer.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\ICustomer.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Interface\\ICustomer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T06:02:26.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Services\\TokenService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAwwBkAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T05:27:16.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IClaim.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IClaim.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Interface\\IClaim.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IClaim.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Interface\\IClaim.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:19:15.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Services\\ClaimService.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Services\\ClaimService.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Services\\ClaimService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAIwCcAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:18:40.091Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ClaimDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\ClaimDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\ClaimDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\ClaimDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\ClaimDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:16:52.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ClaimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\ClaimRepository.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Repositories\\ClaimRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\ClaimRepository.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Repositories\\ClaimRepository.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAWwD0AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:11:59.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InsuranceContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Data\\InsuranceContext.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Data\\InsuranceContext.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Data\\InsuranceContext.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Data\\InsuranceContext.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAmwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:01:56.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Claim.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\Claim.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Claim.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\Claim.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAIwBYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T18:00:16.732Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ClaimController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\ClaimController.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Controllers\\ClaimController.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\ClaimController.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Controllers\\ClaimController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwGoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:36:46.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IHospital.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IHospital.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Interface\\IHospital.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Interface\\IHospital.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Interface\\IHospital.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T17:26:18.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HospitalDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\HospitalDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\HospitalDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\HospitalDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\HospitalDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:57:03.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "HospitalController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\HospitalController.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Controllers\\HospitalController.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\HospitalController.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Controllers\\HospitalController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAwEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T16:49:06.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "HospitalRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\HospitalRepository.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Repositories\\HospitalRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\HospitalRepository.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Repositories\\HospitalRepository.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAqwDkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:55:23.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\CustomerDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\CustomerDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\CustomerDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\CustomerDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAqwA8AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T10:35:06.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:16:47.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAuwEIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:17:28.205Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "SignUpDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\SignUpDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\SignUpDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\SignUpDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\SignUpDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:06:27.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\UserDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\UserDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\UserDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\UserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T08:05:52.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TokenController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\TokenController.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Controllers\\TokenController.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\TokenController.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Controllers\\TokenController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAgwE8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T07:53:16.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Customer.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\Customer.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:43:25.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Hospital.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Hospital.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\Hospital.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Hospital.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\Hospital.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwBMAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:43:10.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\User.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\User.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAwwBUAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:43:01.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "PolicyController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\PolicyController.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Controllers\\PolicyController.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Controllers\\PolicyController.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Controllers\\PolicyController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:25:26.948Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Policy.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\Models\\Policy.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\Models\\Policy.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\Models\\Policy.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:21:33.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PolicyDto.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\PolicyDto.cs",
+              "RelativeDocumentMoniker": "HealthInsuranceAPI\\DTO\\PolicyDto.cs",
+              "ToolTip": "C:\\Users\\User\\Source\\Repos\\HealthInsuranceAPI\\HealthInsuranceAPI\\DTO\\PolicyDto.cs",
+              "RelativeToolTip": "HealthInsuranceAPI\\DTO\\PolicyDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-25T06:19:15.442Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

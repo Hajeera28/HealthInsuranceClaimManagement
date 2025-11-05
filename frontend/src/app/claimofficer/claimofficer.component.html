@@ -1,0 +1,128 @@
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-container">
+    <h1 class="nav-title">{{ currentOfficer?.officerName || 'Claim Officer' }} - Claim Officer</h1>
+    <button class="logout-btn" (click)="logout()">Logout</button>
+  </div>
+</nav>
+
+<div class="main-content">
+  <div class="page-header">
+    <h2>Claims Management</h2>
+    <p>Review and process insurance claims</p>
+  </div>
+
+  <div *ngIf="error" class="error-message">{{ error }}</div>
+
+  <!-- Stats Cards -->
+  <div class="stats-grid">
+    <div class="stat-card">
+      <h3>{{ claims?.length || 0 }}</h3>
+      <p>Total Claims</p>
+    </div>
+    <div class="stat-card">
+      <h3>{{ getPendingClaims() }}</h3>
+      <p>Pending Review</p>
+    </div>
+    <div class="stat-card">
+      <h3>{{ getApprovedClaims() }}</h3>
+      <p>Approved Claims</p>
+    </div>
+    <div class="stat-card">
+      <h3>{{ getRejectedClaims() }}</h3>
+      <p>Rejected Claims</p>
+    </div>
+  </div>
+
+  <div *ngIf="loading && !claims.length" class="loading-state">
+    <div class="spinner"></div>
+    <p>Loading claims...</p>
+  </div>
+
+  <div class="data-table" *ngIf="!loading || claims.length">
+    <div class="table-header">
+      <h3>All Claims ({{ claims.length }})</h3>
+    </div>
+    <div class="table-container">
+      <table *ngIf="claims?.length">
+        <thead>
+          <tr>
+            <th>Claim ID</th>
+            <th>Policy</th>
+            <th>Customer</th>
+            <th>Amount</th>
+            <th>Status</th>
+            <th>Claim Date</th>
+            <th>Settlement Date</th>
+            <th>Hospital</th>
+            <th>Document</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let c of claims">
+            <td class="claim-id">#{{ c.claimId }}</td>
+            <td>{{ c.customerPolicy?.policy?.policyNumber || 'N/A' }}</td>
+            <td>{{ c.customerPolicy?.customer?.fullName || 'N/A' }}</td>
+            <td class="amount">{{ c.claimAmount | currency }}</td>
+            <td>
+              <span class="status-badge" [ngClass]="getStatusClass(c.status)">{{ c.status }}</span>
+            </td>
+            <td>{{ c.claimDate | date:'MMM dd, yyyy' }}</td>
+            <td>{{ c.settlementDate ? (c.settlementDate | date:'MMM dd, yyyy') : '-' }}</td>
+            <td>
+              <span *ngFor="let ch of c.claimHospitals; let last = last">
+                {{ ch.hospital?.hospitalName }}<span *ngIf="!last">, </span>
+              </span>
+            </td>
+            <td>
+              <button *ngIf="c.documentPath" 
+                      class="btn btn-info btn-sm" 
+                      (click)="viewDocument(c.claimId)">
+                View Document
+              </button>
+              <span *ngIf="!c.documentPath" class="text-muted">No document</span>
+            </td>
+            <td>
+              <div class="action-buttons" *ngIf="c.status === 'Submitted'; else checkUnderReview">
+                <button 
+                  class="btn btn-warning" 
+                  (click)="updateStatus(c.claimId, 'Under Review')"
+                  [disabled]="isUpdating(c.claimId)">
+                  <span *ngIf="isUpdating(c.claimId)" class="spinner"></span>
+                  Review
+                </button>
+              </div>
+              <ng-template #checkUnderReview>
+                <div class="action-buttons" *ngIf="c.status === 'Under Review'; else statusFixed">
+                  <button 
+                    class="btn btn-success" 
+                    (click)="updateStatus(c.claimId, 'Approved')"
+                    [disabled]="isUpdating(c.claimId)">
+                    <span *ngIf="isUpdating(c.claimId)" class="spinner"></span>
+                    Approve
+                  </button>
+                  <button 
+                    class="btn btn-danger" 
+                    (click)="updateStatus(c.claimId, 'Rejected')"
+                    [disabled]="isUpdating(c.claimId)">
+                    <span *ngIf="isUpdating(c.claimId)" class="spinner"></span>
+                    Reject
+                  </button>
+                </div>
+              </ng-template>
+              <ng-template #statusFixed>
+                <span class="status-final">{{ c.status }}</span>
+              </ng-template>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div *ngIf="!loading && (!claims || claims.length === 0)" class="empty-state">
+    <h3>No Claims Available</h3>
+    <p>There are currently no claims to review.</p>
+  </div>
+</div>
